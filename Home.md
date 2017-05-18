@@ -20,4 +20,18 @@ If no match is found, child imitates the perceived vowel and adds it to its repe
 6. Child iterates once through repertoire, identifying conflicts between weighted phones. Phone conflicts are resolved by shifting or merging (absorption or midpoint). Repertoire is updated once: only conflicts identified in initial pass are addressed. 
 7. Child weighs phones to reflect possible changes in repertoire/vocabulary.
 
+Increment
+Increases each agent’s age by 1. If this results in an agent reaching the age of maturity (10% lifespan), that agent will ‘purge’ the extraneous vowels in their repertoire i.e. vowels which are not being used in any words and thus have a weight of 0. After that, they cease listening and only talk to the children and babies in the population.
 
+increment():
+    for agent in population:
+        agent.age += 1
+        if agent.age == age_of_maturity:
+            remove vowels with weight == 0
+
+Charon
+Agents who have completed lifespan steps are ferried off to a land where the streets are paved with RAM, everyone gets their own dedicated cache and no data is ever deleted or corrupted. 
+
+If a non-ancestor group is removed, the cycle counter increments. 
+
+Charon is also the function that calls the sampling and proto reports (either phones or vowels, according to the sampling method). 
