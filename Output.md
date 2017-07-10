@@ -1,3 +1,5 @@
+GIF output from this version can be viewed [here](https://drive.google.com/open?id=0B5INSNF4kTEAeS1pWFI0ZXJPSVU)
+
 **Game summary shell report**  
 When the simulation is finished, the window will halt on the final sampling until you click on it to see the prototypes in their original and current positions. 
 
