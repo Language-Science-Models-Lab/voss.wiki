@@ -1,6 +1,11 @@
 Welcome to the VoSS wiki!
+# Interface
+When you run Game_fns.py, a text menu will appear with a list of command keywords. You can run a simulation using the default parameters with "run", or go through a brief tutorial with "demo" if you want to set your own parameters. When you change the language or start a simulation, a window will pop up showing the base convention. Click on the chart to close it.
 
-Action of the Program
+If "show" is ON, you'll see the results updated at every time step. Otherwise, a graphics window will pop up when the set number of cycles have completed. You can then run a new simulation by repeating the steps above, or enter "extend" to continue running the same simulation. You can also switch sampling modes (to "phones" or "vowels") or redraw the results using "draw" to get the shifting report (macroscopic view) or "draw last" to get the most recent mesoscopic view. 
+
+
+# Action of the Program
 
 Time Steps
 
