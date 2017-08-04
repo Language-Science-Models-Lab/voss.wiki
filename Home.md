@@ -45,3 +45,6 @@ Agents who have completed lifespan steps are ferried off to a land where the str
 If a non-ancestor group is removed, the cycle counter increments. 
 
 Charon is also the function that calls the sampling and proto reports (either phones or vowels, according to the sampling method). 
+
+
+Keywords: simulating language change complex system vowel diachronic synchronic modeling software 
