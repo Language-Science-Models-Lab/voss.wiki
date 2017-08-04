@@ -1,4 +1,4 @@
-Welcome to the VoSS wiki!
+Welcome to the wiki for Vowel System Sandbox -- a complex systems model of language change!
 # Interface
 When you run Game_fns.py, a text menu will appear with a list of command keywords. You can run a simulation using the default parameters with "run", or go through a brief tutorial with "demo" if you want to set your own parameters. When you change the language or start a simulation, a window will pop up showing the base convention. Click on the chart to close it.
 
