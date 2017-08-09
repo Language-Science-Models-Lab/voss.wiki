@@ -1,6 +1,12 @@
 Welcome to the wiki for Vowel System Sandbox -- a complex systems model of language change!
 
-VoSS is intended to model vowel systems change and give researchers and linguists a venue for exploring the parameters of a simulation where agents imitate each other. 
+VoSS is intended to model vowel systems change and give researchers and linguists a venue for exploring the parameters of a simulation where agents imitate each other. This page will help you get started so that you can run your own simulation and watch language change in a microscopic model of a complex system. Currently VoSS models the changes in vowel inventory systems, but we are slowly expanding to add other components.   
+  
+[Agents Wiki Page](https://github.com/Language-Science-Models-Lab/voss/wiki/Agents)
+[Parameters Wiki Page](https://github.com/Language-Science-Models-Lab/voss/wiki/Agents)
+[Ways to contribute](https://github.com/Language-Science-Models-Lab/voss/wiki/Contributing-to-VoSS)
+[Understanding the Output](https://github.com/Language-Science-Models-Lab/voss/wiki/Output)
+[Simulation Parameters](https://github.com/Language-Science-Models-Lab/voss/wiki/Parameters)
 
 # Interface
 When you run Game_fns.py, a text menu will appear with a list of command keywords. You can run a simulation using the default parameters with "run", or go through a brief tutorial with "demo" if you want to set your own parameters. When you change the language or start a simulation, a window will pop up showing the base convention. Click on the chart to close it.
