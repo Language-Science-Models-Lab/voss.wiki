@@ -5,9 +5,20 @@ VoSS is intended to model vowel systems change and give researchers and linguist
 [Agents Wiki Page](https://github.com/Language-Science-Models-Lab/voss/wiki/Agents)   
 [Parameters Wiki Page](https://github.com/Language-Science-Models-Lab/voss/wiki/Agents)   
 [Ways to contribute](https://github.com/Language-Science-Models-Lab/voss/wiki/Contributing-to-VoSS)   
-[Understanding the Output](https://github.com/Language-Science-Models-Lab/voss/wiki/Output)
+[Understanding the Output](https://github.com/Language-Science-Models-Lab/voss/wiki/Output)     
 [Simulation Parameters](https://github.com/Language-Science-Models-Lab/voss/wiki/Parameters)   
-   
+  
+# Use case (Normal Flow): 
+1. User indicates that she wants to run a simulation using the default parameters.   
+2. The system will show the parameters and display the dynamically-generated lexicon.   
+3. The system will present the base convention with summary of parameters below a vowel chart indicating the live vowel convention.   
+4. The user will confirm (via mouse-click in the chart) that they are ready to begin the simulation.    
+5. The system will print the lexicon with average vowel pronunciations among adult agents and present the convention plot with full adult sampling and averages at step-wise intervals until the requisite number of cycles is complete.    
+6. The user will confirm that they are ready to proceed.   
+7. The system will present the final convention juxtaposed with the base convention averages without individual sampling.     
+8. User confirms via mouse-click in the chart that she is finished viewing the final output.     
+9. The system will close the chart and maintain the current simulation.     
+  
 # Interface
 When you run Game_fns.py, a text menu will appear with a list of command keywords. You can run a simulation using the default parameters with "run", or go through a brief tutorial with "demo" if you want to set your own parameters. When you change the language or start a simulation, a window will pop up showing the base convention. Click on the chart to close it.
 
